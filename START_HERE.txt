@@ -1,0 +1,29 @@
+MALL EUN MARKETPLACE
+
+1. Buat database MySQL:
+CREATE DATABASE ecommerce_marketplace CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+2. Jalankan:
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate:fresh --seed
+php artisan serve
+
+3. Buka:
+http://127.0.0.1:8000
+
+AKUN BAWAAN
+Admin   : admin.malleun@gmail.com / password
+Pembeli : customer.malleun@gmail.com / password
+
+CATATAN REVISI
+- Tampilan pembeli dibuat seperti marketplace umum sederhana.
+- Tampilan admin dibuat berbeda dengan sidebar gelap dan dashboard operasional.
+- Sistem utama tetap: auth, middleware role, admin, buyer, produk, keranjang, checkout, pesanan, struk thermal.
+
+
+UPDATE FITUR ADMIN:
+- Tambahan menu Kategori, Jasa, Produk dengan tampilan ala admin lama.
+- Tambahan modal input kategori dan produk.
+- Jalankan migration baru: php artisan migrate
