@@ -28,7 +28,6 @@
                     <i class="fa-solid fa-gauge-high"></i> <span>Dashboard</span>
                 </a>
 
-                <div class="classic-menu-title">MASTER DATA</div>
                 <a href="{{ route('admin.categories.index') }}" class="{{ request()->routeIs('admin.categories.*') ? 'active' : '' }}">
                     <i class="fa-solid fa-layer-group"></i> <span>Kategori</span>
                 </a>
@@ -39,12 +38,10 @@
                     <i class="fa-solid fa-truck-field"></i> <span>Supplier</span>
                 </a>
 
-                <div class="classic-menu-title">TRANSAKSI</div>
                 <a href="{{ route('admin.orders.index') }}" class="{{ request()->routeIs('admin.orders.*') ? 'active' : '' }}">
                     <i class="fa-solid fa-receipt"></i> <span>Transaksi</span>
                 </a>
 
-                <div class="classic-menu-title">LAINNYA</div>
                 <a href="{{ route('admin.users.index') }}" class="{{ request()->routeIs('admin.users.*') ? 'active' : '' }}">
                     <i class="fa-solid fa-users"></i> <span>Pengguna</span>
                 </a>

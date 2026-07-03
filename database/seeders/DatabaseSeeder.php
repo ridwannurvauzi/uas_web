@@ -16,24 +16,24 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $admin = User::updateOrCreate(
-            ['email' => 'admin.malleun@gmail.com'],
+            ['email' => 'admin@gmail.com'],
             [
-                'name' => 'Raka Pratama',
+                'name' => 'RidwanNV',
                 'password' => Hash::make('password'),
                 'role' => 'admin',
                 'phone' => '081234560001',
-                'address' => 'Jl. Melati Raya No. 12, Bandung',
+                'address' => 'Jl. Bandung',
             ]
         );
 
         $buyer = User::updateOrCreate(
-            ['email' => 'customer.malleun@gmail.com'],
+            ['email' => 'pembeli@gmail.com'],
             [
-                'name' => 'Nadia Pratiwi',
+                'name' => 'Dedeysf',
                 'password' => Hash::make('password'),
                 'role' => 'buyer',
                 'phone' => '082134567890',
-                'address' => 'Jl. Anggrek No. 18, Jakarta Selatan',
+                'address' => 'Jl. Bandung',
             ]
         );
 
